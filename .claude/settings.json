@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(\"C:/tools/php84/php.exe\" \"C:/tools/composer.phar\" install --no-interaction --prefer-source)",
+      "PowerShell(Get-CimInstance Win32_Process -Filter \"Name='php.exe'\")",
+      "Bash(C:/tools/php84/php.exe -r ' *)",
+      "Bash(\"C:/tools/php84/php.exe\" \"C:/tools/composer.phar\" install --no-interaction --prefer-dist)",
+      "Bash(\"C:/tools/php84/php.exe\" artisan *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://127.0.0.1:8010/)",
+      "Bash(curl -s http://127.0.0.1:8010/)",
+      "Bash(C:/tools/php84/php.exe artisan tinker '--execute= *)",
+      "Bash(rm -f \"c:/Users/McMes/Desktop/church-cms/storage/framework/views/\"*.php)",
+      "Bash(cd /tmp)",
+      "Bash(curl -s -b cookies_super.txt __TRACKED_VAR__/dashboard -o resp.html -w 'status: %{http_code}\\\\n')",
+      "Bash(\"C:/tools/php84/php.exe\" -r \"file_exists\\('database/database.sqlite'\\) || touch\\('database/database.sqlite'\\);\")",
+      "Bash(echo \"exit: $?\")",
+      "Read(//tmp/**)",
+      "Bash(APP_ENV=testing C:/tools/php84/php.exe artisan tinker '--execute= *)"
+    ]
+  }
+}
